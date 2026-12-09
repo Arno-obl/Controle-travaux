@@ -9,4 +9,4 @@ Appli de remplissage des fiches des annexes du PAQ BESS Ensio (FC-01 à FC-05, F
 
 Données : stockées uniquement dans le navigateur de la tablette (IndexedDB). Sauvegarde / restauration en .json depuis le bouton « Chantier ».
 
-Version 1.0 – 02/12/2026
+Version 1.2 – 08/12/2026
